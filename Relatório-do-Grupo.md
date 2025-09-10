@@ -45,4 +45,5 @@
 <li>API e Json do Mobile dos Filmes</li>
 <li>Protótipo do mapa do jogo</li>
 <li>Sprites do personagem principal</li>
+<li>Ajudei a Giovanna com as dúvidas do Mobile</li>
 </ol>
