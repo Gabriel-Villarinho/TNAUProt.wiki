@@ -12,7 +12,7 @@
 <img width="66%" alt="Image - Interactable" src="https://github.com/user-attachments/assets/b5c58472-747f-4911-aaee-e74eb9d7dafd" />
 
 <h3>Movimento</h3>
-<img width="66%" alt="Image - Movid" src="https://github.com/user-attachments/assets/bd655d8c-6b6d-46ba-8eed-21f7d704ead7" />
+<img width="66%" alt="Image - Movimento" src="https://github.com/user-attachments/assets/bd655d8c-6b6d-46ba-8eed-21f7d704ead7" />
 
-<h3></h3>
-<img width="66%" alt="image" src="https://github.com/user-attachments/assets/67482bce-769e-4522-87c6-9434ba3d1fd7" />
+<h3>Troca Cena</h3>
+<img width="66%" alt="Image - Troca Cena" src="https://github.com/user-attachments/assets/67482bce-769e-4522-87c6-9434ba3d1fd7" />
