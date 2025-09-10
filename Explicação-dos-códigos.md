@@ -69,7 +69,8 @@
 
 ### ControleBotao
 
-![ControleBotao](https://github.com/user-attachments/assets/b0a88110-f1b7-487b-abf9-9fa53d1e0a18)
+<img width="677" height="639" alt="image" src="https://github.com/user-attachments/assets/6bb093f0-6d95-4e78-92b6-61c69bff11d0" />
+
 
 - Fazendo com que o script da porta seja acionado quando o botão for clicado
 
