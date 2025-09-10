@@ -1,6 +1,8 @@
-# Classes
+# Cena Principal
 
-## Alien
+## Classes
+
+### Alien
 
 ![Alien](https://github.com/user-attachments/assets/f8689738-364e-4a44-9d3c-9e3b04fba4d4)
 
@@ -11,7 +13,7 @@
 
 - Esse é o método que faz com que o alien ataque o player, ele é chamado em outro script após algumas condicionais ocorrerem
 
-## CameraJogo
+### CameraJogo
 
 
 ![CameraJogo](https://github.com/user-attachments/assets/f09fd92e-1550-4635-b1c7-a6a208bf99de)
@@ -39,7 +41,7 @@
 
 - Método utilizado para a navegação das câmeras com as setas do teclado e as teclas A e D, com um intervalo para que essa navegação não ocorra a cada frame
 
-## Personagem
+### Personagem
 
 ![Personagem](https://github.com/user-attachments/assets/a24c60ce-ae0c-41ea-b29e-cf8f8404d058)
 
@@ -53,9 +55,9 @@
 
 - Métodos que ainda não foram utilizados ainda no projeto
 
-# Scripts
+## Scripts
 
-## Porta
+### Porta
 
 ![Porta](https://github.com/user-attachments/assets/9d6e235b-1fec-4850-bfed-dace101d8790)
 
@@ -65,19 +67,19 @@
 
 - Fazendo a porta abrir ou fechar
 
-## ControleBotao
+### ControleBotao
 
 ![ControleBotao](https://github.com/user-attachments/assets/b0a88110-f1b7-487b-abf9-9fa53d1e0a18)
 
 - Fazendo com que o script da porta seja acionado quando o botão for clicado
 
-## MovimentoCam
+### MovimentoCam
 
 ![MovimentoCam](https://github.com/user-attachments/assets/33ed0abd-b4b9-48a5-8e43-5b1c75e037ba)
 
 - Fazendo com que a câmera se mexa com a posição do cursor e tenha um limite para virar
 
-## SistemaCam
+### SistemaCam
 
 ![SistemaCam](https://github.com/user-attachments/assets/a217c2b0-cda3-4352-b2e1-7e4b8b154ae0)
 
@@ -95,7 +97,7 @@
 
 - Método para que o botão da tela de Game Over reinicie o jogo
 
-## GameMngr
+### GameMngr
 
 ![GameMngr](https://github.com/user-attachments/assets/168bb587-d486-4a30-b783-d785948bb002)
 
