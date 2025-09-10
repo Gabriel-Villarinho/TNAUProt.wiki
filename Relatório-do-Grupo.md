@@ -25,6 +25,7 @@
 <li>Programação do Aplicativo dos Filmes</li>
 <li>Json do Mobile dos Jogos</li>
 <li>Modelagem 3D</li>
+<li>Sprites do Game (Pixel Arts)</li>
 <li>UI do Game</li>
 <li>Banner do Jogo</li>
 <li>Texturas do Personagens</li>
