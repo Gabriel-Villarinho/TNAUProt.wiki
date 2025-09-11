@@ -112,9 +112,20 @@
 
 - Método para que o botão da tela de vitória reinicie o jogo
 
+
 # Minigames 1 e 2
 ![Coletar_Páginas](https://github.com/user-attachments/assets/1fcf98ea-1a7c-44c7-ab73-996ddaea548c)
+
+- Código para coletar as paginas no Minigame 1.
+
 ![Câmera_Minigames](https://github.com/user-attachments/assets/6eacdea3-36ff-4233-9676-1af14514736e)
+
+- Código para a câmera seguir o player nos minigames.
+
 ![Movimento_Minigame1](https://github.com/user-attachments/assets/bfdceadc-335b-4d5d-a3aa-5b81aa7ccda5)
+
+- Código de movimento no primeiro minigame.
+
 ![Trocar_Cena](https://github.com/user-attachments/assets/2f051285-eb2b-4d62-bc98-2aa7e8df6af9)
 
+- Script para trocar as cenas.
