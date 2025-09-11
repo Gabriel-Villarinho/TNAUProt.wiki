@@ -111,3 +111,10 @@
 ![GameMngr3](https://github.com/user-attachments/assets/09f7a2c7-a589-4911-b3f5-c0e6f6832736)
 
 - Método para que o botão da tela de vitória reinicie o jogo
+
+# Minigames 1 e 2
+![Coletar_Páginas](https://github.com/user-attachments/assets/1fcf98ea-1a7c-44c7-ab73-996ddaea548c)
+![Câmera_Minigames](https://github.com/user-attachments/assets/6eacdea3-36ff-4233-9676-1af14514736e)
+![Movimento_Minigame1](https://github.com/user-attachments/assets/bfdceadc-335b-4d5d-a3aa-5b81aa7ccda5)
+![Trocar_Cena](https://github.com/user-attachments/assets/2f051285-eb2b-4d62-bc98-2aa7e8df6af9)
+
